@@ -1,0 +1,10 @@
+{
+  "name": "CenteIA PRO Setter System",
+  "description": "A complete management and AI-powered setter department hub for CenteIA PRO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered lead scoring",
+    "Smart setter assistant",
+    "KPI tracking dashboard"
+  ]
+}
